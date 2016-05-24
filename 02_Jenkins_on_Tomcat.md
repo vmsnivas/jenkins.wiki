@@ -43,8 +43,8 @@
 
 - Now let us configure the Tomcat
 	- Change the hostname from "localhost" to "dev1.linux-library.ll"
-		- <Engine name="Catalina" defaultHost="dev1.linux-lirary.ll">
- 		- <Host name="dev1.linux-library.ll"  appBase="webapps">
+		- \<Engine name="Catalina" defaultHost="dev1.linux-lirary.ll">
+ 		- \<Host name="dev1.linux-library.ll"  appBase="webapps">
 
 - Configure a user to manage the UI. Edit "/u01/tomcat/conf/tomcat-users.xml" and add the following 
   above "</tomcat-users>" tag.
