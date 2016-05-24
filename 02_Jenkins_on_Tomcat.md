@@ -34,9 +34,9 @@
 - Now start the tomcat application
 	* tomcat start
 
-NOTE : Here you'll face some problems as the default ports of Jenkins and Tomcat are the same (8080)
-	So we'll change the Jenkins port to some other in my case i am using 18080. Also will change
-	the hostname, users and roles in tomcat
+**NOTE : Here you'll face some problems as the default ports of Jenkins and Tomcat are the same (8080)**
+	**So we'll change the Jenkins port to some other in my case i am using 18080. Also will change**
+	**the hostname, users and roles in tomcat**
 
 - To change the default port of Jenkins edit "/etc/sysconfig/jenkins"
 	* JENKINS_PORT="18080"
