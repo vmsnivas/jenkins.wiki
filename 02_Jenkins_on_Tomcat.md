@@ -48,9 +48,9 @@
 
 - Configure a user to manage the UI. Edit "/u01/tomcat/conf/tomcat-users.xml" and add the following 
   above "</tomcat-users>" tag.
-	- <role rolename="manager-gui"/>
- 	- <role rolename="tomcat"/>
- 	- <user username="arjun" password="aDminTom" roles="tomcat,manager-gui"/>
+	- \<role rolename="manager-gui"/>
+ 	- \<role rolename="tomcat"/>
+ 	- \<user username="arjun" password="aDminTom" roles="tomcat,manager-gui"/>
 
 - Now you can be able to use Jenkins through Tomcat. All you need to do is to load the below url
 	- http://dev1.linux-library.ll:8080/jenkins/
