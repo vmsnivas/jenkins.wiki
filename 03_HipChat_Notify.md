@@ -1,6 +1,7 @@
 # Notify your team about the build with status in HipChat
 
 - To have this feature you need to install the HipChat Plugin.
+
         * Go to "Manage Jenkins"
         * Click on "Manage Plugins"
         * Click on "Available tab"
@@ -8,6 +9,7 @@
         * Select "HipChat Plugin" and click on "Install without restart"
 
 - Now restart your jenkins. You can do it depending on the way using jenkins.
+
         - If you are using jenkins directly then
                 * service jenkins restart
         - If you are using jenkins through tomcat then
@@ -16,7 +18,9 @@
                 * http://<HOSTNAME/IP>:8080/jenkins/restart
 
 - Now you need to login to your HipChat web-ui and go to the room on which you have Admin access.
-        -- **NOTE : To get admin access you need to create a room. You will be admin of the room that you've created.**
+
+        -- NOTE : To get admin access you need to create a room. You will be admin of the room that you've created.
+
         * Login to your hipchat account ( https://<my-hipchat>.hipchat.com/rooms/ )
                 -- Ex: https://linux-library.hipchat.com/rooms/
         * Find and click on the room you've created.
@@ -31,6 +35,7 @@
                 * Copy that number.
 
 - Now you need to configure these details in Jenkins.
+
         * Go to your jenkins home page click on "Manage Jenkins"
         * Click on "Configure System"
         * Go to "Global HipChat Notifier Settings" and provide the following settings
@@ -41,6 +46,7 @@
         * Click Save
 
 - Now in your project add the "Post-build Actions"
+
         * Click on "Add post-build action"
         * Select "HipChat Notifications" and provide the following details
                 * Project Room          : <Paste your room-id here>
